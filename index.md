@@ -17,4 +17,4 @@ My long-term career goal is to transition from hands-on wet-lab work into a data
 
 Contact Information: myersa24@oregonstate.edu
 ## Resume:
-- [View My Resume] (DS101%20Resume%20Draft.pdf)
+- [View My Resume](DS101%20Resume%20Draft.pdf)
